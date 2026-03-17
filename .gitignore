@@ -1,0 +1,5 @@
+# Local WAMP/Server files
+.DS_Store
+Thumbs.db
+config/db_local.php
+*.log
